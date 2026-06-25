@@ -1,0 +1,11 @@
+¿Qué es un condicional?
+
+Un condicional es una estructura de programación que permite tomar decisiones dependiendo de si una condición se cumple o no.
+
+¿Para qué sirve?
+
+Sirve para ejecutar diferentes acciones según el resultado de una condición.
+
+Situación cotidiana:
+
+Si está lloviendo, llevo un paraguas. Si no está lloviendo, salgo sin paraguas.
