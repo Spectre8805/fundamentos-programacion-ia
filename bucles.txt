@@ -1,0 +1,11 @@
+¿Qué es un bucle?
+
+Un bucle es una estructura de programación que permite repetir un conjunto de instrucciones varias veces.
+
+¿Para qué sirve?
+
+Sirve para automatizar tareas repetitivas sin tener que escribir el mismo código una y otra vez.
+
+Actividad cotidiana:
+
+Lavar una pila de platos. Mientras queden platos sucios, se sigue lavando uno por uno hasta terminar.
