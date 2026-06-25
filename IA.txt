@@ -1,0 +1,19 @@
+¿Qué es la inteligencia artificial?
+
+La inteligencia artificial (IA) es una rama de la informática que permite a las máquinas aprender, analizar información y realizar tareas que normalmente requieren inteligencia humana.
+
+¿Cómo puede ayudar a un desarrollador?
+
+Puede ayudar a generar código, detectar errores, explicar conceptos, automatizar tareas repetitivas y proponer soluciones a problemas de programación.
+
+¿Cuáles son sus ventajas y limitaciones?
+
+Ventajas:
+1. Ahorra tiempo en tareas repetitivas.
+2. Ayuda a aprender y resolver dudas rápidamente.
+3. Puede aumentar la productividad.
+
+Limitaciones:
+1. Puede cometer errores o dar información incorrecta.
+2. Depende de la calidad de las instrucciones que recibe.
+3. No reemplaza el criterio ni la creatividad de un desarrollador.
