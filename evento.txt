@@ -1,0 +1,13 @@
+¿Qué es un evento?
+
+Un evento es una acción o suceso que ocurre en un programa y que provoca una respuesta.
+
+¿Dónde se utilizan los eventos?
+
+Los eventos se utilizan en aplicaciones, páginas web, videojuegos y programas interactivos para responder a las acciones del usuario.
+
+Tres ejemplos de eventos en aplicaciones o sitios web:
+
+1. Hacer clic en un botón.
+2. Escribir una tecla en el teclado.
+3. Enviar un formulario.
